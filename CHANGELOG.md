@@ -2,6 +2,14 @@
 
 All notable changes to the "Translate i18n by l10n.dev" extension will be documented in this file.
 
+## [1.15.0] — 2026-12-13
+
+### Added
+- **LLM as a judge**: New `useLlmJudge` setting, enabled by default, lets you disable the second-model review of translations. The review adds processing time but is not charged; available on Standard and higher plans and ignored on lower plans.
+
+### Technical Details
+- Updated [ai-l10n-sdk](https://www.npmjs.com/package/ai-l10n-sdk) to v1.13.0 and the bundled [ai-l10n-mcp](https://www.npmjs.com/package/ai-l10n-mcp) server to v1.3.0
+
 ## [1.14.2] — 2026-11-11
 
 ### Changed

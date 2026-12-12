@@ -223,6 +223,7 @@ suite("Translation Command Tests", () => {
       const mockConfig = {
         get: sinon.stub().returns(false),
       };
+      mockConfig.get.withArgs("useLlmJudge", true).returns(false);
       sinon
         .stub(vscode.workspace, "getConfiguration")
         .returns(mockConfig as any);
@@ -254,6 +255,7 @@ suite("Translation Command Tests", () => {
       assert.ok(mockTranslationService.translate.calledOnce);
       const requestArg = mockTranslationService.translate.args[0][0];
       assert.strictEqual(requestArg.targetLanguageCode, "es-ES");
+      assert.strictEqual(requestArg.useLlmJudge, false);
     });
   });
 
