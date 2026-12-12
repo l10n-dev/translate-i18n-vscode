@@ -27,6 +27,7 @@ AI-powered localization in VS Code. [Translate i18n](https://l10n.dev/ws/transla
 - **[Glossary](#translation-glossary)** — pin your terminology so the AI uses your exact wording, not a valid-but-wrong synonym.
 - **[Linguistic instructions](#linguistic-instructions)** — steer overall tone and style: "use formal tone", "don't translate product names".
 - **Style switches** — contractions on or off, and shortening when a translation runs longer than the source.
+- **LLM as a judge** — enable or disable a second-model review for critical and major errors, including meaning, omissions, terminology, grammar, placeholders, and locale conventions (default: true). The review adds processing time but is not charged; available on Standard and higher plans and ignored on lower plans.
 
 ### ⚡ Fits your workflow
 
@@ -129,6 +130,7 @@ Configure translation behavior in VS Code settings (`Ctrl+,` and search for "l10
 
 - **Use Contractions**: Makes translations less formal (default: true)
 - **Use Shortening**: Uses shortened forms if translation is longer than source (default: false)
+- **Use LLM Judge**: Review each translation with a second AI model and fix critical and major errors (meaning, omissions, terminology, grammar, placeholders, and locale conventions). Adds processing time but is not charged. Available on Standard and higher plans; ignored on lower plans (default: true)
 - **Generate Glossary**: Generate and save a glossary from source and translated content for this language pair. See [Translation Glossary](#translation-glossary)
 - **Generate Plural Forms**: Generates additional plural form strings (e.g., for i18next) with plural suffixes. Do not enable for strict source-to-target mapping (default: false)
 - **Translate Metadata**: Translate metadata along with UI strings. For example, in Flutter ARB files, metadata entries like `@key` contain descriptions that can also be translated. Enable to translate metadata (default: false)

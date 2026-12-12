@@ -300,6 +300,7 @@ async function performTranslation(
         targetLanguageCode: normalizedTargetLanguage,
         useContractions: config.get(CONFIG.KEYS.USE_CONTRACTIONS, true),
         useShortening: config.get(CONFIG.KEYS.USE_SHORTENING, false),
+        useLlmJudge: config.get(CONFIG.KEYS.USE_LLM_JUDGE, true),
         generateGlossary,
         generatePluralForms: config.get(
           CONFIG.KEYS.GENERATE_PLURAL_FORMS,
